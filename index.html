@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Book Writers - Elegant Women's Club</title>
+    
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1412534214136994');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1412534214136994&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        body {
+            background-color: #FFF5F7; /* Soft Pinkish Background */
+            color: #4A4A4A;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 15px;
+        }
+        .container {
+            width: 100%;
+            max-width: 480px;
+            background: #ffffff;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(212, 163, 115, 0.15);
+            overflow: hidden;
+            border: 2px solid #FFD1DC;
+        }
+        .header {
+            text-align: center;
+            padding: 25px 20px 15px;
+            background: linear-gradient(135deg, #FFF0F3 0%, #FFE4E8 100%);
+            border-bottom: 1px solid #F8B195;
+        }
+        .logo {
+            width: 75px;
+            height: 75px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #D4A373;
+            margin-bottom: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .header h1 {
+            font-size: 20px;
+            color: #5C258D;
+            margin-bottom: 5px;
+            font-weight: 700;
+        }
+        .header p {
+            font-size: 13px;
+            color: #7A7A7A;
+        }
+        .content {
+            padding: 20px;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 18px;
+            font-weight: 600;
+            color: #D4A373;
+            margin-bottom: 15px;
+        }
+        
+        /* Work Plans Grid */
+        .plans-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .plan-card {
+            padding: 15px;
+            border-radius: 16px;
+            border: 1px solid rgba(0,0,0,0.05);
+            transition: transform 0.2s ease;
+        }
+        .plan-card:hover {
+            transform: translateY(-2px);
+        }
+        .card-1 { background-color: #FFE4E8; } /* Soft Blush Pink */
+        .card-2 { background-color: #F0E6FF; } /* Pastel Lavender */
+        .card-3 { background-color: #FFF0E5; } /* Soft Peach */
+        .card-4 { background-color: #FFF6E0; border: 1px solid #D4A373; } /* Rose Gold */
+
+        .plan-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+        }
+        .plan-title {
+            font-size: 15px;
+            font-weight: 600;
+            color: #333333;
+        }
+        .badge {
+            font-size: 10px;
+            background: #ffffff;
+            padding: 3px 8px;
+            border-radius: 20px;
+            font-weight: 500;
+            color: #5C258D;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .plan-details {
+            font-size: 12px;
+            color: #555555;
+            margin-bottom: 8px;
+        }
+        .plan-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px dashed rgba(0,0,0,0.1);
+            padding-top: 8px;
+        }
+        .salary {
+            font-size: 14px;
+            font-weight: 700;
+            color: #2E7D32;
+        }
+        .select-btn {
+            background: linear-gradient(135deg, #FF6F61 0%, #D4A373 100%);
+            color: white;
+            border: none;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 500;
+            text-decoration: none;
+            box-shadow: 0 3px 8px rgba(255, 111, 97, 0.3);
+        }
+
+        /* Notice Card (Salary Process & Disclaimer) */
+        .notice-card {
+            background: linear-gradient(135deg, #FFF8E7 0%, #FFF3CD 100%);
+            border: 2px dashed #D4A373;
+            border-radius: 16px;
+            padding: 14px;
+            margin-top: 15px;
+            box-shadow: 0 4px 15px rgba(212, 163, 115, 0.15);
+        }
+        .notice-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: #8C6D46;
+            margin-bottom: 6px;
+        }
+        .notice-content p {
+            font-size: 11px;
+            color: #555555;
+            margin-bottom: 4px;
+            line-height: 1.4;
+        }
+
+        /* Horizontal Trust Badges */
+        .trust-badges-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 6px;
+            margin: 15px 0;
+        }
+        .trust-badge {
+            flex: 1;
+            padding: 8px 4px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 3px;
+        }
+        .badge-icon { font-size: 16px; }
+        .badge-text { font-size: 9px; font-weight: 600; color: #333333; line-height: 1.2; }
+        
+        .badge-gov { background-color: #E8F4FD; border: 1px solid #BEE3F8; } 
+        .badge-upi { background-color: #E6FFFA; border: 1px solid #B2F5EA; } 
+        .badge-pickup { background-color: #FEFCBF; border: 1px solid #FAF089; } 
+        .badge-ladies { background-color: #FED7D7; border: 1px solid #FEB2B2; } /* Pink Badge */
+
+        /* Final Ready to Start & Animated Button */
+        .final-cta-section {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .ready-title {
+            font-size: 18px;
+            color: #5C258D;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+        .join-btn-animated {
+            display: block;
+            width: 100%;
+            background: linear-gradient(135deg, #FF6F61 0%, #845EC2 100%);
+            color: #ffffff;
+            padding: 15px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 15px;
+            box-shadow: 0 8px 20px rgba(132, 94, 194, 0.4);
+            animation: pulse-animation 2s infinite;
+        }
+        @keyframes pulse-animation {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(132, 94, 194, 0.7); }
+            50% { transform: scale(1.03); box-shadow: 0 0 0 12px rgba(132, 94, 194, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(132, 94, 194, 0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header with Logo -->
+        <div class="header">
+            <img src="1000138320.jpg" alt="Global Book Writers Logo" class="logo">
+            <h1>💖 Elegant Women's Book & Story Club</h1>
+            <p>Join our exclusive community & start earning!</p>
+        </div>
+
+        <div class="content">
+            <div class="section-title">📚 Our Best – Work Plans</div>
+
+            <div class="plans-grid">
+                <!-- Plan 1 -->
+                <div class="plan-card card-1">
+                    <div class="plan-header">
+                        <span class="plan-title">📗 7 Days Project</span>
+                        <span class="badge">⭐ Popular</span>
+                    </div>
+                    <div class="plan-details">✏️ Pages: 150 (50 front & back)</div>
+                    <div class="plan-footer">
+                        <div class="salary">💰 ₹13,500</div>
+                        <a href="https://t.me/+wFsiFlXEwqI2Njg1" class="select-btn">💖 Select</a>
+                    </div>
+                </div>
+
+                <!-- Plan 2 -->
+                <div class="plan-card card-2">
+                    <div class="plan-header">
+                        <span class="plan-title">📘 10 Days Project</span>
+                        <span class="badge">✨ Standard</span>
+                    </div>
+                    <div class="plan-details">✏️ Pages: 180 (90 front & back)</div>
+                    <div class="plan-footer">
+                        <div class="salary">💰 ₹16,000</div>
+                        <a href="https://t.me/+wFsiFlXEwqI2Njg1" class="select-btn">💖 Select</a>
+                    </div>
+                </div>
+
+                <!-- Plan 3 -->
+                <div class="plan-card card-3">
+                    <div class="plan-header">
+                        <span class="plan-title">📙 15 Days Project</span>
+                        <span class="badge">🌟 Growth</span>
+                    </div>
+                    <div class="plan-details">✏️ Pages: 240 (120 front & back)</div>
+                    <div class="plan-footer">
+                        <div class="salary">💰 ₹22,000</div>
+                        <a href="https://t.me/+wFsiFlXEwqI2Njg1" class="select-btn">💖 Select</a>
+                    </div>
+                </div>
+
+                <!-- Plan 4 -->
+                <div class="plan-card card-4">
+                    <div class="plan-header">
+                        <span class="plan-title">📕 26 Days Project</span>
+                        <span class="badge">🏆 Best Value</span>
+                    </div>
+                    <div class="plan-details">✏️ Pages: 380 (190 front & back)</div>
+                    <div class="plan-footer">
+                        <div class="salary">💰 ₹28,000</div>
+                        <a href="https://t.me/+wFsiFlXEwqI2Njg1" class="select-btn">💖 Select</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Salary Process & Disclaimer Box -->
+            <div class="notice-card">
+                <div class="notice-title">💡 Important Information</div>
+                <div class="notice-content">
+                    <p><strong>💡 Salary Process:</strong> 1st salary received in advance, remaining after work at our place.</p>
+                    <p><strong>📦 Disclaimer:</strong> All material provided by us. Delivery & pickup service available.</p>
+                </div>
+            </div>
+
+            <!-- Horizontal Trust Badges -->
+            <div class="trust-badges-container">
+                <div class="trust-badge badge-gov">
+                    <span class="badge-icon">🏛️</span>
+                    <span class="badge-text">Govt Approved</span>
+                </div>
+                <div class="trust-badge badge-upi">
+                    <span class="badge-icon">💸</span>
+                    <span class="badge-text">UPI Payout</span>
+                </div>
+                <div class="trust-badge badge-pickup">
+                    <span class="badge-icon">🚚</span>
+                    <span class="badge-text">Pickup</span>
+                </div>
+                <div class="trust-badge badge-ladies">
+                    <span class="badge-icon">👩</span>
+                    <span class="badge-text">2,400+ Ladies</span>
+                </div>
+            </div>
+
+            <!-- Ready to Start Section with Pulsing Button -->
+            <div class="final-cta-section">
+                <h2 class="ready-title">Ready to Start</h2>
+                <a href="https://t.me/+wFsiFlXEwqI2Njg1" class="join-btn-animated">
+                    JOIN TELEGRAM CHANNEL 🚀
+                </a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
+
